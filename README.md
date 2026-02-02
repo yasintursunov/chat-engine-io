@@ -1,14 +1,20 @@
-Chatbase
+# Chatbase
+
 Realtime chat using Node js with chatengine.io, React Vite
 
 
-Local Development
-npm install
+## Local Development
 
 
-for front end
-npm install
-npm run dev
-for backend
-cp b-end/ npm i
-npm start
+
+1.for front end
+
+2.npm install
+
+3.npm run dev
+
+4.for backend
+
+6.cp b-end/ npm i
+
+7.npm start
